@@ -1,0 +1,74 @@
+{
+  "name": "@leozhang325/huashu-nuwa",
+  "version": "2.0.1",
+  "description": "女娲：把任何人蒸馏成可运行的思维 Skill。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "author": "花叔",
+  "homepage": "https://github.com/alchaincyf/nuwa-skill",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alchaincyf/nuwa-skill.git"
+  },
+  "keywords": [
+    "agh-plugin",
+    "agnes",
+    "agent-skill"
+  ],
+  "files": [
+    "index.mjs",
+    "skills",
+    "assets/icon.png",
+    "package.json",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Huashu Nuwa",
+          "summary": "Huashu Nuwa for the AGH Harness workbench.",
+          "description": "Install with agh package add agh-huashu-nuwa.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Huashu Nuwa 插件",
+              "summary": "Huashu Nuwa 插件，用于 AGH Harness 工作台。",
+              "description": "使用 agh package add agh-huashu-nuwa 安装。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Huashu Nuwa",
+      "summary": "Huashu Nuwa for the AGH Harness workbench.",
+      "description": "Install with agh package add agh-huashu-nuwa.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Huashu Nuwa 插件",
+          "summary": "Huashu Nuwa 插件，用于 AGH Harness 工作台。",
+          "description": "使用 agh package add agh-huashu-nuwa 安装。"
+        }
+      }
+    }
+  },
+  "agnesDocs": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
